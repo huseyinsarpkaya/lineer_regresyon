@@ -1,0 +1,10 @@
+
+thetas.json
+
+__pycache__/
+*.pyc
+.venv/
+
+lineer.pdf
+evaluation_sheet.md
+ft_linear_regression_rehber.pdf
